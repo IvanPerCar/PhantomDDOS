@@ -18,7 +18,6 @@ PROBES=0; FAILS=0; SLOW=0; BASE_T=0; OK_REQ=0
 C1='\033[36m'; C2='\033[35m'; CG='\033[32m'; CY='\033[33m'; CR='\033[31m'
 CD='\033[90m'; CW='\033[97m'; N='\033[0m'
 UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
-
 banner(){
   clear 2>/dev/null || true
   printf "${C1}"

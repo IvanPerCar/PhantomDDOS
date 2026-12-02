@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="475" height="115" alt="Phantom" src="https://github.com/user-attachments/assets/ba95c1b9-b4ba-46be-bbb7-5fd19c659275" />
+  <img width="458" height="133" alt="image" src="https://github.com/user-attachments/assets/b1e3d421-1f5e-4a3e-98f4-0493537ee3dd" />
 
   <h1>👻 Phantom</h1>
 </div>

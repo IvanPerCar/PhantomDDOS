@@ -19,19 +19,25 @@ C1='\033[36m'; C2='\033[35m'; CG='\033[32m'; CY='\033[33m'; CR='\033[31m'
 CD='\033[90m'; CW='\033[97m'; N='\033[0m'
 UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
 
-Aquí tienes el banner con todo el ASCII art en una sola línea, manteniendo los colores y la estructura original:
+banner(){
+  clear 2>/dev/null || true
+  printf "${C1}"
+  cat <<'ART'
+██████╗ ██╗  ██╗ █████╗ ███╗   ██╗████████╗ ██████╗ ███╗   ███╗
+██╔══██╗██║  ██║██╔══██╗████╗  ██║╚══██╔══╝██╔═══██╗████╗ ████║
+██████╔╝███████║███████║██╔██╗ ██║   ██║   ██║   ██║██╔████╔██║
+██╔═══╝ ██╔══██║██╔══██║██║╚██╗██║   ██║   ██║   ██║██║╚██╔╝██║
+██║     ██║  ██║██║  ██║██║ ╚████║   ██║   ╚██████╔╝██║ ╚═╝ ██║
+╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝    ╚═════╝ ╚═╝     ╚═╝
+ART
+  printf "${N}"
 
-bash
-Download
-Copy
-banner(){ 
-  clear 2>/dev/null || true 
-  printf "${C1}" 
-  cat <<'ART'██████╗ ██╗  ██╗ █████╗ ███╗   ██╗████████╗ ██████╗ ███╗   ███╗██╔══██╗██║  ██║██╔══██╗████╗  ██║╚══██╔══╝██╔═══██╗████╗ ████║██████╔╝███████║███████║██╔██╗ ██║   ██║   ██║   ██║██╔████╔██║██╔═══╝ ██╔══██╗██╔══██║██║╚██╗██║   ██║   ██║   ██║██║╚██╔╝██║██║     ██║  ██║██║  ██║██║ ╚████║   ██║   ╚██████╔╝██║ ╚═╝ ██║╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝    ╚═════╝ ╚═╝     ╚═╝ART  
-  printf "\033[38;5;208m" 
-  cat <<'ART'██████╗ ██████╗  ██████╗ ███████╗██╔══██╗██╔══██╗██╔═══██╗██╔════╝██║  ██║██║  ██║██║   ██║███████╗██║  ██║██║  ██║██║   ██║╚════██║██████╔╝██████╔╝╚██████╔╝███████║╚═════╝ ╚═════╝  ╚═════╝ ╚══════╝ART  
-  printf "${N}" 
-  printf "${C2}        Herramienta de ataques de Denegación de Servicio${N}\n" 
+  # DDOS en naranja
+  printf "\033[38;5;208m"
+  echo "                         D D O S"
+  printf "${N}"
+
+  printf "${C2}        Herramienta de ataques de Denegación de Servicio${N}\n"
   printf "${CD}        v%s  ·  autor Phantom Security Suite  ·  mac + linux${N}\n\n" "$VERSION"
 }
 g(){ printf "${CG}%s${N}\n" "$*"; }

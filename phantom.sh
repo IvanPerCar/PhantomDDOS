@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ╔══════════════════════════════════════════════════════════════╗
-# ║  Phantom — saturación multivector con rotación de IP     ║
-# ║  auto IvanPerCar                                            ║
+# ║  Phantom DDOS — saturación multivector con rotación de IP    ║
+# ║  autor Phantom Security Suite                                ║
 # ╚══════════════════════════════════════════════════════════════╝
 # Uso: bash phantom.sh [-d dominio] [-t segundos] [-m modo] [-p proxies.txt]
 # Modos: 1 mixto (directo+proxy) · 2 solo rotación · 3 solo directo · 4 máximo (+Tor)
@@ -21,6 +21,7 @@ UA='Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, l
 
 banner(){
   clear 2>/dev/null || true
+
   printf "${C1}"
   cat <<'ART'
 ██████╗ ██╗  ██╗ █████╗ ███╗   ██╗████████╗ ██████╗ ███╗   ███╗
@@ -30,9 +31,20 @@ banner(){
 ██║     ██║  ██║██║  ██║██║ ╚████║   ██║   ╚██████╔╝██║ ╚═╝ ██║
 ╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝  ╚═══╝   ╚═╝    ╚═════╝ ╚═╝     ╚═╝
 ART
+
+  printf "\033[38;5;208m"
+  cat <<'ART'
+██████╗ ██████╗  ██████╗ ███████╗
+██╔══██╗██╔══██╗██╔═══██╗██╔════╝
+██║  ██║██║  ██║██║   ██║███████╗
+██║  ██║██║  ██║██║   ██║╚════██║
+██████╔╝██████╔╝╚██████╔╝███████║
+╚═════╝ ╚═════╝  ╚═════╝ ╚══════╝
+ART
+
   printf "${N}"
   printf "${C2}        Herramienta de ataques de Denegación de Servicio${N}\n"
-  printf "${CD}        v%s  ·  autor IvanPerCar  ·  mac + linux${N}\n\n" "$VERSION"
+  printf "${CD}        v%s  ·  autor Phantom Security Suite  ·  mac + linux${N}\n\n" "$VERSION"
 }
 g(){ printf "${CG}%s${N}\n" "$*"; }
 y(){ printf "${CY}%s${N}\n" "$*"; }
